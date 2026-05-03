@@ -1,0 +1,85 @@
+body {
+  background: #f4f6f9;
+  font-family: sans-serif;
+  transition: 0.3s;
+}
+.header {
+  background: white;
+  padding: 25px;
+  text-align: center;
+}
+.main {
+  padding: 30px;
+}
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+/* DARK MODE */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .header {
+  background: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+
+body.dark-mode .card {
+  background: #1e1e1e;
+}
+
+body.dark-mode table {
+  color: #e0e0e0;
+}
+
+body.dark-mode .table-hover tbody tr:hover {
+  background: #2a2a2a;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #aaa;
+}
+
+body.dark-mode .modal-content {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+body.dark-mode .btn-outline-dark {
+  color: #fff;
+  border-color: #aaa;
+}
+
+body.dark-mode .btn-outline-dark:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* FIX TABLE DARK MODE */
+body.dark-mode .table {
+  --bs-table-bg: #1e1e1e;
+  --bs-table-color: #e0e0e0;
+  --bs-table-border-color: #444;
+}
+
+body.dark-mode .table-hover tbody tr:hover {
+  --bs-table-hover-bg: #2a2a2a;
+}
+
+body.dark-mode .table thead {
+  background: #2a2a2a;
+}
+
+body.dark-mode th {
+  color: #fff;
+}
